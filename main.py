@@ -1,6 +1,6 @@
 import os
 
-LINE = "Bitcoin: its crash flushed $3.8B of leverage in a single day, so a year out the sellers left are the ones who already sold."
+LINE = "Bitcoin: its crash purged $3.8B of leverage in a single day, so a year out the sellers left are the ones who already sold."
 
 
 def main():
